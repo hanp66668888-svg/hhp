@@ -1,0 +1,7 @@
+{
+  "display_name": "数据分析助手",
+  "display_name_en": "Data Analyzer",
+  "description_zh": "对表格数据进行统计分析，生成可视化报告。触发词：分析数据、数据报告、帮我统计一下。",
+  "description_en": "Perform statistical analysis on tabular data and generate reports. Trigger: analyze data, data report.",
+  "version": "v0.9.0"
+}
